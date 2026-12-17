@@ -1,0 +1,18 @@
+struct Vector2 {
+    x: int,
+    y: int
+}
+
+fn dot(a: Vector2, b: Vector2) -> int {
+    return a.x * b.x + a.y * b.y;
+}
+
+fn main() -> int {
+    const scale: int = 2;
+    let v1 = Vector2 { x: 3 * scale, y: 4 * scale };
+    let v2 = Vector2 { x: 5, y: 10 };
+    let d = dot(v1, v2);
+    print("Dot product:");
+    print(d);
+    return 0;
+}

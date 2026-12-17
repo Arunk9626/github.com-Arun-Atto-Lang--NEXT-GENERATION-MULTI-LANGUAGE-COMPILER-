@@ -1,0 +1,23 @@
+name: Arun-Atto-Lang CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  compiler-linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: sudo apt-get update && sudo apt-get install -y cmake ninja-build g++ python3
+      - name: Configure and build with CMake + Ninja
+        run: |
+          cmake -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+          cmake --build build
+      - name: Run Astra compiler tests
+        run: bash tests/compiler_tests.sh
+      - name: Verify Astra Packages CLI
+        run: python3 package-manager/astra_pkg.py --version && python3 package-manager/astra_pkg.py doctor

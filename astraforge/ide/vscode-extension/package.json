@@ -1,0 +1,27 @@
+{
+  "name": "astra-language",
+  "displayName": "Astra Language Support",
+  "description": "Syntax highlighting and diagnostics for the Astra programming language (Arun-Atto-Lang).",
+  "version": "0.1.0",
+  "publisher": "astraforge",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Programming Languages"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "astra",
+        "aliases": ["Astra", "astra"],
+        "extensions": [".astra"]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "astra",
+        "scopeName": "source.astra",
+        "path": "./syntaxes/astra.tmLanguage.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AstraForge",
+  "description": "AstraForge Multi-Language Compiler Ecosystem and Astra Studio Web IDE powered by a C++20 compiler, Astra IR, LLVM IR emission, and five coordinated AI engineering agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+fn main() -> int {
+    let message: string = "Hello from Arun-Atto-Lang";
+    print(message);
+    return 0;
+}
